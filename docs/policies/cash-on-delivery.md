@@ -1,8 +1,8 @@
 # Cash on delivery (COD)
 
-Owner: Payments. Last reviewed: 15 Jul 2026.
+Owner: Payments. Last reviewed: 3 Nov 2026.
 
-Cash on delivery is available for orders under 10,000 rupees, at serviceable PIN codes only. Large furniture
+Cash on delivery is available for orders under 15,000 rupees, at serviceable PIN codes only. Large furniture
 can't be paid by COD at any value. Customers may pay the courier in cash or by scanning the courier's UPI code.
 
 ## Refunds on COD orders
